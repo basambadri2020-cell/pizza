@@ -1,0 +1,298 @@
+html{scroll-behavior: smooth;}
+body{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+header {
+    height: 100vh;
+    background-image: url(OIP.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+
+header *{
+    z-index: 10;
+}
+
+
+
+.navbar img{
+    width: 100px;
+    height: 100px;
+}
+
+.navbar ul{
+    list-style: none;
+    display: flex;
+     justify-content: space-between;
+     align-items: center;
+}
+
+.navbar ul a{
+    text-decoration: none;
+     margin-right: 100px;
+     font-weight: 600;
+     color: white;
+}
+
+.navbar ul a:hover{
+    border-bottom: solid orange 3px;
+    text-shadow: 3px 3px 5px orange;
+}
+
+
+
+.navbar{
+    display: flex;
+       align-items: center;
+    justify-content: space-between;
+    background-color: orange;
+    height: 100px;
+    padding: 0px 20px;
+}
+
+ .content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 75%;
+}
+
+.content h2{
+    font-size: 35px;
+    word-spacing: 5px;
+    text-transform: capitalize;
+    color: white;
+}
+
+.content h2 span{
+    color: orange;
+}
+
+.content p{
+      font-weight: 600;
+      color: white;
+}
+
+.btn{
+    text-decoration: none;
+    border: orange solid 3px;
+    padding: 15px;
+    border-radius: 15px
+}
+
+.content .btn-2{
+    color: orange;
+      font-weight: 600;
+       background-color:transparent;
+}
+
+header::before{
+   
+    content:" ";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.616);
+}
+
+main .container{
+    height: 80vh;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.container .head2 h2,
+#offers  h2,
+#mineu h2{
+    font-size: 30px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+
+#offers  h2{
+    text-align: center;
+}
+
+.container .head2 p{
+    font-size: 14px;
+     text-align: center;
+     color: rgb(46, 43, 43);
+}
+
+.container .about{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.container .about p{
+    color: rgb(49, 45, 45);
+    margin: 30px 0;
+    line-height: 1.5;
+    width: 500px;
+}
+
+.container .about .btn2{
+    border: black solid 2px;
+    color: black;
+}
+
+
+
+ 
+
+
+.container #content img{
+       width: 400px;
+       border: rgba(61, 54, 54, 0.842) solid 2px;
+      
+}
+
+#offers{
+    height: 80vh;
+    display: flex;
+     justify-content: center;
+    background-color:#222;
+}
+
+#offers img{
+    width: 200px;
+    border-radius: 50%;
+    
+}
+
+#offers h2{
+    color: yellow;
+}
+
+#offers .head p{
+    color: aliceblue;
+    font-size: 12px;
+    transform: translate(0 20px);
+}
+
+#offers .head{
+    text-align: center;
+}
+
+#offers .body3{
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     margin-left: 100px;
+}
+
+#offers .body3 .meal{
+    transform: translate(-150px,200px);
+}
+
+#offers .body3 .meal h3{
+    color: aliceblue;
+}
+#offers .body3 .meal p{
+    color: rgb(189, 182, 182);
+    width: 200px;
+    line-height: 1.5;
+    font-size: 14px;
+}
+
+#offers .body3 .meal .bx span{
+    color:yellow ;
+    font-size: 30px;
+}
+
+#mineu{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: ;
+    position: relative;
+}
+
+#mineu img{
+    width: 100px;
+    transform: translate(-200px,100px);
+    height: 80px;
+    border-radius: 50%;
+    border: solid rgba(0, 0, 0, 0.74) 2px;
+}
+
+
+#mineu .head{
+    position: absolute;
+    top: 0;
+    font-style: italic;
+    font-family: cursive;
+    
+}
+
+#mineu .head p{
+    font-size: 14px;
+    color: gray;
+}
+
+#mineu .main-mineu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 400px;
+}
+
+#mineu .main-mineu .body-mineu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px;
+    flex-direction: column;
+ 
+    
+}
+
+#mineu .main-mineu .body-mineu2{
+    display: flex;
+   flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 40px;
+}
+
+#mineu h3 span{
+    margin-left: 100px;
+    font-size: 20px;
+    color: darkgreen;
+}
+
+#mineu h3{
+    text-shadow: 2px 2px 10px darkgreen;
+}
+
+#mineu h3,span{
+    padding-bottom: 20px;
+   border-bottom: gray dashed 1px;
+}
+
+ #btn{
+        position: fixed;
+        right:50px;
+        bottom:50px;
+        background-color: orange;
+        color:aliceblue;
+        font-size: 40px;
+        border:none;
+        padding: 10px 20px;
+     }
+
+
+
+
+
+

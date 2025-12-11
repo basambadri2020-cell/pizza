@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <header>
+       
+        <div class="navbar">
+            <img src="pizza-logo.jpg">
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#history">History</a></li>
+                    <li><a href="#mineu">Mineu</a></li>
+                    <li><a href="#offers">Offers</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="content">
+            <h2>Welcome to<span> food lover </span>restaurant</h2>
+            <p>here you can find best food in th world</p>
+            <a href="#" class="btn btn-2">book a taple</a>
+        </div>
+     
+    </header>
+    <main>
+        <div class="container">
+            <div id="content">
+                    <div class="head2">
+                        <h2 id="history">our restaurant history</h2>
+                        <p>more than 25+ years of expeariants</p>
+                    </div>
+                    <div class="about">
+                    <div class="main2">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque nisi laborum reprehenderit unde doloribus voluptatibus magni in atque tempore Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque perferendis placeat distinctio? Quia maiores eum sequi maxime quibusdam neque aliquid. saepe.</p>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque nisi laborum reprehenderit unde doloribus voluptatibus magni in atque tempore saepe
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae molestiae ut soluta tenetur unde, debitis mollitia explicabo. Reiciendis, quod error..</p>
+                        <a href="#" class="btn btn2">Learn More</a>
+                    </div>
+                    <img src="meals.jpg"> 
+                    </div>
+            </div>
+        </div>
+    </main>
+
+   <section id="offers">
+            <div class="main3">
+                <div class="head">
+                        <h2>our special offers</h2>
+                        <p>more than 25+ years of expeariants</p>
+                </div>
+                <div class="body3">
+                    <img src="blate.1.jpg">
+                    <div class="meal">
+                        <h3>Meat Salat</h3>
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Adipisci, illo.</p>
+                        <p class="bx"><del><sup>$55.0</sup></del><span>$40.99</span></p>
+                    </div>
+
+                 
+
+                    <img src="blate(3).webp">
+                    <div class="meal">
+                        <h3>Salamo Salat</h3>
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Adipisci, illo.</p>
+                        <p class="bx"><del><sup>$55.0</sup></del><span>$40.99</span></p>
+                    </div>
+                </div>
+            </div>
+   </section>
+
+   <section id="mineu">
+            <div class="main-mineu">
+            <div class="head">
+                <h2>Main mineu</h2>
+                        <p>more than 25+ years of expeariants</p> 
+            </div>
+             
+            <div class="body-mineu">
+                <img src="pasta.11.jpg">
+                <div class="blate">
+                    <h3>Pasta blate <span>$5.00</span></h3>
+                    <p>Lorem ipsum dolor sit amet consectetur<br> adipisicing elit. Quod, impedit.</p>
+                </div>
+                
+                 <img src="caviar 12.jpg">
+                <div class="blate">
+                    <h3>Caviar with meat<span>$25.00</span></h3>
+                    <p>Lorem ipsum dolor sit amet consectetur<br> adipisicing elit. Quod, impedit.</p>
+                </div>
+                 <img src="salat.13.jpg">
+                <div class="blate">
+                    <h3>Mixed salat<span>$3.00</span></h3>
+                    <p>Lorem ipsum dolor sit amet consectetur<br> adipisicing elit. Quod, impedit.</p>
+                </div>
+                </div>
+
+                <div class="body-mineu2">
+                 <img src="cake14.webp">
+                <div class="blate">
+                    <h3>Vanila Cake<span>$10.00</span></h3>
+                    <p>Lorem ipsum dolor sit amet consectetur<br> adipisicing elit. Quod, impedit.</p>
+                </div>
+                 <img src="حهئئشز15.webp">
+                <div class="blate">
+                    <h3>Meet Pizza<span>$20.00</span></h3>
+                    <p>Lorem ipsum dolor sit amet consectetur <br>adipisicing elit. Quod, impedit.</p>
+                </div>
+                 <img src="ice-creamز16.jpg">
+                <div class="blate">
+                    <h3>Ice-cream<span>$13.00</span></h3>
+                    <p>Lorem ipsum dolor sit amet consectetur<br> adipisicing elit. Quod, impedit.</p>
+                </div>
+            </div>
+            </div>
+   </section>
+    <button id="btn">Go Up</button>
+    <script>
+        let btn = document.getElementById('btn');
+window.onscroll=function(){
+          if(scrollY <= 400)
+          {
+            btn.style.display='none'
+          }
+          else{
+            btn.style.display='block'
+          }
+};
+btn.onclick=function(){
+    window.scroll({
+        left:0,
+        top:0,
+        behavior:'smooth'
+    })
+}
+    </script>
+</body>
+</html>
